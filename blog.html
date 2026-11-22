@@ -11,9 +11,8 @@ permalink: /blog/
   <li class="post-list-item">
     {% if post.teaser %}
     <a href="{{ post.url | relative_url }}">
-      <img class="post-thumb"
-           src="{{ post.teaser | prepend: '/assets/' | relative_url }}"
-           alt="{{ post.teaser_alt | default: post.title }}">
+      {% assign teaser_alt = post.teaser_alt | default: post.title %}
+      {% include img.html src=post.teaser alt=teaser_alt class="post-thumb" size="thumb" link=false %}
     </a>
     {% endif %}
     <div class="post-list-body">

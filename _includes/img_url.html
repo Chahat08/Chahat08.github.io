@@ -1,0 +1,17 @@
+{%- comment -%}
+  URL of the web-sized copy of assets/<src> made by scripts/optimize_images.py,
+  or of the original when no copy exists (GIFs, or a new image not processed yet).
+  src: path under assets/, e.g. "art/greenwood_fall.jpg"
+  size: "thumb" (600px) or "large" (1600px, default)
+{%- endcomment -%}
+{%- assign img_parts = include.src | split: "." -%}
+{%- assign img_ext = img_parts | last | downcase -%}
+{%- assign img_url = include.src | prepend: "/assets/" -%}
+{%- if img_ext == "jpg" or img_ext == "jpeg" or img_ext == "png" -%}
+  {%- if include.size == "thumb" -%}{%- assign img_w = "600" -%}{%- else -%}{%- assign img_w = "1600" -%}{%- endif -%}
+  {%- assign img_stem = img_parts | pop | join: "." -%}
+  {%- assign img_web = "/assets/web/" | append: img_stem | append: "-" | append: img_w | append: ".webp" -%}
+  {%- assign img_hit = site.static_files | where: "path", img_web | first -%}
+  {%- if img_hit -%}{%- assign img_url = img_web -%}{%- endif -%}
+{%- endif -%}
+{{- img_url | relative_url -}}

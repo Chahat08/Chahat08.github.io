@@ -4,9 +4,8 @@ layout: default
  
 <article>
   {% if page.teaser %}
-  <img class="post-teaser"
-       src="{{ page.teaser | prepend: '/assets/' | relative_url }}"
-       alt="{{ page.teaser_alt | default: page.title }}">
+  {% assign teaser_alt = page.teaser_alt | default: page.title %}
+  {% include img.html src=page.teaser alt=teaser_alt class="post-teaser" eager=true %}
   {% endif %}
   <h2>{{ page.title }}</h2>
   {% assign posted_day = page.date | date: "%Y%m%d" %}

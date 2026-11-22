@@ -10,7 +10,7 @@ featured: true
 Walking around my neighbourhood in Brooklyn in October makes for a memorable time. Occasional spikes of bright orange catch your eye every now and then, and it's a 50/50 chance that it is either a pumpkin (bonus if it's carved) or a tree in its glorious fall foliage. And, of course, it is always a delight seeing a skeleton posed waving at you from someone's window. Halloween is one of my favorite times to be in New York.
 
 <figure class="post-figure">
-  <img src="{{ '/assets/blog/halloween_26/pumpkins.jpg' | relative_url }}" style="object-position: center 65%" alt="Thank you to whoever put these jack-o'-lanterns. Very fun to walk under :D">
+  {% include img.html src="blog/halloween_26/pumpkins.jpg" alt="Thank you to whoever put these jack-o'-lanterns. Very fun to walk under :D" style="object-position: center 65%" %}
   <figcaption>Thank you to whoever put these jack-o'-lanterns. Very fun to walk under :D</figcaption>
 </figure>
 
@@ -18,10 +18,10 @@ One such walk yesterday brought me back to the serene Greenwood Cemetery. Last y
 
 <figure class="post-figure" style="--photo-h: 7.5rem">
   <div class="photo-row">
-    <img src="{{ '/assets/blog/halloween_26/1.jpg' | relative_url }}" style="object-position: center 70%" alt="Red and gold trees above rows of headstones under a clear blue sky">
-    <img src="{{ '/assets/blog/halloween_26/2.jpg' | relative_url }}" alt="A towering tree in yellow foliage above a narrow cemetery path">
-    <img src="{{ '/assets/blog/halloween_26/3.jpg' | relative_url }}" alt="A leaf-strewn path under an arching canopy of trees">
-    <img src="{{ '/assets/blog/halloween_26/4.jpg' | relative_url }}" style="object-position: center 60%" alt="Two orange-red trees on a hilltop of headstones beside a winding road">
+    {% include img.html src="blog/halloween_26/1.jpg" size="thumb" alt="Red and gold trees above rows of headstones under a clear blue sky" style="object-position: center 70%" %}
+    {% include img.html src="blog/halloween_26/2.jpg" size="thumb" alt="A towering tree in yellow foliage above a narrow cemetery path" %}
+    {% include img.html src="blog/halloween_26/3.jpg" size="thumb" alt="A leaf-strewn path under an arching canopy of trees" %}
+    {% include img.html src="blog/halloween_26/4.jpg" size="thumb" alt="Two orange-red trees on a hilltop of headstones beside a winding road" style="object-position: center 60%" %}
   </div>
   <figcaption>Fall foliage in the Greenwood Cemetery from my walk.</figcaption>
 </figure>
@@ -30,8 +30,8 @@ After a walk through the winding ways of the cemetery, I chanced upon this lone 
 
 <figure class="post-figure" style="--photo-h: 12.5rem">
   <div class="photo-row">
-    <img src="{{ '/assets/blog/halloween_26/painting.jpg' | relative_url }}" style="object-position: center 90%" alt="A watercolor sketch of Greenwood Cemetery held up in front of the real view">
-    <img src="{{ '/assets/blog/halloween_26/bench.jpg' | relative_url }}" style="object-position: center 20%" alt="A sketchbook lying open on a wooden bench with a plaque reading In memory of Ben">
+    {% include img.html src="blog/halloween_26/painting.jpg" size="thumb" alt="A watercolor sketch of Greenwood Cemetery held up in front of the real view" style="object-position: center 90%" %}
+    {% include img.html src="blog/halloween_26/bench.jpg" size="thumb" alt="A sketchbook lying open on a wooden bench with a plaque reading In memory of Ben" style="object-position: center 20%" %}
   </div>
   <figcaption>Thank you, Ben. Hope your rest is peaceful.</figcaption>
 </figure>

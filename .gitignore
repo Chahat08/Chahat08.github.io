@@ -4,3 +4,5 @@ _site/
 .jekyll-metadata
 .bundle/
 vendor/
+# Web-sized image copies, made by scripts/optimize_images.py (the deploy workflow runs it).
+assets/web/

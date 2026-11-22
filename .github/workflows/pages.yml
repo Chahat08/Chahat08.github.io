@@ -26,6 +26,17 @@ jobs:
         with:
           ruby-version: "4.0"
           bundler-cache: true
+      # Web-sized image copies (scripts/optimize_images.py). The cache keeps them between
+      # deploys; the script only rebuilds copies whose original changed.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: assets/web
+          key: web-images-${{ hashFiles('assets/**/*.jpg', 'assets/**/*.jpeg', 'assets/**/*.png', 'assets/**/*.JPG', 'scripts/optimize_images.py') }}
+          restore-keys: web-images-
+      - run: pip install pillow && python scripts/optimize_images.py
       - id: pages
         uses: actions/configure-pages@v5
       - run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"

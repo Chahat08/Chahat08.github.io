@@ -11,7 +11,7 @@ permalink: /projects/
   {% for project in sorted %}
   <a class="project-card" href="{{ project.url | relative_url }}">
     {% if project.thumb %}
-    <img src="{{ project.thumb | prepend: '/assets/' | relative_url }}" alt="{{ project.title }}">
+    {% include img.html src=project.thumb alt=project.title size="thumb" link=false %}
     {% endif %}
     <div class="project-card-body">
       <h3>{{ project.title }}</h3>

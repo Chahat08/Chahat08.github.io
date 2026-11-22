@@ -12,7 +12,7 @@ graphic_caption: Aces of Hearts (Shadertoy)
 ---
 
 <video class="graphic-embed" controls autoplay loop muted playsinline
-       poster="{{ '/assets/blog/ace_of_hearts/ace_of_hearts.png' | relative_url }}">
+       poster="{% include img_url.html src="blog/ace_of_hearts/ace_of_hearts.png" %}">
   <source src="{{ '/assets/blog/ace_of_hearts/ace_of_hearts.webm' | relative_url }}" type="video/webm">
   Your browser does not support the video tag.
 </video>

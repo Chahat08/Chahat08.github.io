@@ -12,7 +12,7 @@ graphic_caption: Rubies&Emeralds (Shadertoy)
 ---
 
 <video class="graphic-embed" controls autoplay loop muted playsinline
-       poster="{{ '/assets/blog/rubies_emeralds/rubies_emeralds.png' | relative_url }}">
+       poster="{% include img_url.html src="blog/rubies_emeralds/rubies_emeralds.png" %}">
   <source src="{{ '/assets/blog/rubies_emeralds/rubies_emeralds.webm' | relative_url }}" type="video/webm">
   Your browser does not support the video tag.
 </video>

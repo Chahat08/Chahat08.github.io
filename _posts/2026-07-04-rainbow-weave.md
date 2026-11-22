@@ -12,7 +12,7 @@ graphic_caption: Rainbow Weave (Shadertoy)
 ---
 
 <video class="graphic-embed" controls autoplay loop muted playsinline
-       poster="{{ '/assets/graphics/rainbow_weave.png' | relative_url }}">
+       poster="{% include img_url.html src="graphics/rainbow_weave.png" %}">
   <source src="{{ '/assets/graphics/rainbow_weave.webm' | relative_url }}" type="video/webm">
   Your browser does not support the video tag.
 </video>
@@ -62,7 +62,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
 This gives us a clean static rainbow:
 
-![Static rainbow gradient]({{ '/assets/blog/rainbow_weave/v1.png' | relative_url }})
+{% include img.html src="blog/rainbow_weave/v1.png" alt="Static rainbow gradient" %}
 
 ## Step 2: Dropping the if-else chain
 
@@ -148,7 +148,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
 Now the rainbow drifts smoothly across the screen and loops forever:
 
-![Time-varying rainbow gradient]({{ '/assets/blog/rainbow_weave/v2.png' | relative_url }})
+{% include img.html src="blog/rainbow_weave/v2.png" alt="Time-varying rainbow gradient" %}
 
 > **Tip:** the direction is just a matter of which coordinate you drive. Swapping `uv.x` for `uv.y` in that line — `float x=fract(uv.y+iTime*speed);` — makes the gradient scroll vertically instead of horizontally.
 
@@ -200,7 +200,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
 The result: the left half scrolls horizontally while the right half scrolls vertically — two regions, two directions, from a single branch on `uv.x`.
 
-![Screen split into horizontal and vertical halves]({{ '/assets/blog/rainbow_weave/v3.png' | relative_url }})
+{% include img.html src="blog/rainbow_weave/v3.png" alt="Screen split into horizontal and vertical halves" %}
 
 ## Step 5: Alternating bands
 
@@ -258,7 +258,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
 Now the columns alternate horizontal and vertical flow, giving that woven look:
 
-![Alternating vertical bands scrolling in perpendicular directions]({{ '/assets/blog/rainbow_weave/v4.png' | relative_url }})
+{% include img.html src="blog/rainbow_weave/v4.png" alt="Alternating vertical bands scrolling in perpendicular directions" %}
 
 ## Step 6: A full grid — the weave
 
@@ -320,7 +320,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord)
 
 And there it is — a grid of rainbow cells flowing in alternating directions, weaving over and under each other:
 
-![Full grid of rainbow cells alternating direction in a checkerboard weave]({{ '/assets/blog/rainbow_weave/v5.png' | relative_url }})
+{% include img.html src="blog/rainbow_weave/v5.png" alt="Full grid of rainbow cells alternating direction in a checkerboard weave" %}
 
 > **Tip:** using the same cell count on both axes gives rectangular cells on a non-square screen. To keep the cells square, let the vertical count follow the aspect ratio:
 >

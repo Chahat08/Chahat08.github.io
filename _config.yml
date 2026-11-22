@@ -48,3 +48,5 @@ exclude:
   - Gemfile.lock
   - README.md
   - giscus.json
+  - scripts
+  - assets/web/manifest.json

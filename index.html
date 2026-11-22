@@ -14,7 +14,7 @@ title: Chahat Kalsi
 
 <!-- Intro -->
 <section id="about" class="intro">
-  <img src="{{ '/assets/portrait.jpg' | relative_url }}" alt="Chahat Kalsi">
+  {% include img.html src="portrait.jpg" alt="Chahat Kalsi" size="thumb" link=false eager=true %}
   <div>
     <div class="title-row">
       <p><strong>PhD Candidate</strong><br><span class="muted">Computer Science, New York University</span></p>
@@ -73,7 +73,7 @@ title: Chahat Kalsi
     {% for pub in site.data.publications %}
     <li>
       <div class="pub-item">
-        <img class="pub-thumb" src="{{ pub.thumb | prepend: '/assets/' | relative_url }}" alt="Paper thumbnail">
+        {% include img.html src=pub.thumb alt=pub.title class="pub-thumb" size="thumb" %}
         <div class="pub-meta">
           <strong>{{ pub.title }}</strong>
           {% if pub.badge %}<span class="badge">{{ pub.badge }}</span>{% endif %}
@@ -98,7 +98,7 @@ title: Chahat Kalsi
     {% for pub in site.data.posters %}
     <li>
       <div class="pub-item">
-        <img class="pub-thumb" src="{{ pub.thumb | prepend: '/assets/' | relative_url }}" alt="Paper thumbnail">
+        {% include img.html src=pub.thumb alt=pub.title class="pub-thumb" size="thumb" %}
         <div class="pub-meta">
           <strong>{{ pub.title }}</strong>
           {% if pub.badge %}<span class="badge">{{ pub.badge }}</span>{% endif %}
@@ -123,7 +123,7 @@ title: Chahat Kalsi
     {% for pub in site.data.talks %}
     <li>
       <div class="pub-item">
-        <img class="pub-thumb" src="{{ pub.thumb | prepend: '/assets/' | relative_url }}" alt="Paper thumbnail">
+        {% include img.html src=pub.thumb alt=pub.title class="pub-thumb" size="thumb" %}
         <div class="pub-meta">
           <strong>{{ pub.title }}</strong>
           {% if pub.badge %}<span class="badge">{{ pub.badge }}</span>{% endif %}
@@ -148,7 +148,7 @@ title: Chahat Kalsi
     {% for pub in site.data.other_projects %}
     <li>
       <div class="pub-item">
-        <img class="pub-thumb" src="{{ pub.thumb | prepend: '/assets/' | relative_url }}" alt="Paper thumbnail">
+        {% include img.html src=pub.thumb alt=pub.title class="pub-thumb" size="thumb" %}
         <div class="pub-meta">
           <strong>{{ pub.title }}</strong>
           {% if pub.badge %}<span class="badge">{{ pub.badge }}</span>{% endif %}
@@ -190,18 +190,36 @@ title: Chahat Kalsi
     <figure>
       <a href="{{ post.url | relative_url }}">
         {% if post.graphic_video %}
-        <video class="graphic-thumb" autoplay loop muted playsinline
-               poster="{{ post.graphic_poster | prepend: '/assets/' | relative_url }}">
-          <source src="{{ post.graphic_video | prepend: '/assets/' | relative_url }}" type="video/webm">
+        <video class="graphic-thumb" data-lazy-video loop muted playsinline preload="none"
+               poster="{% include img_url.html src=post.graphic_poster size="thumb" %}">
+          <source data-src="{{ post.graphic_video | prepend: '/assets/' | relative_url }}" type="video/webm">
         </video>
         {% else %}
-        <img src="{{ post.graphic_poster | prepend: '/assets/' | relative_url }}" alt="{{ post.graphic_caption | default: post.title }}">
+        {% include img.html src=post.graphic_poster alt=post.graphic_caption size="thumb" link=false %}
         {% endif %}
       </a>
       <figcaption>{{ post.graphic_caption | default: post.title }}</figcaption>
     </figure>
     {% endfor %}
   </div>
+  <script>
+    // Demo videos only download once they scroll into view; until then the poster image shows.
+    (function () {
+      var videos = document.querySelectorAll('video[data-lazy-video]');
+      function start(video) {
+        video.querySelectorAll('source[data-src]').forEach(function (s) { s.src = s.dataset.src; });
+        video.load();
+        video.play().catch(function () {});
+      }
+      if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { observer.unobserve(e.target); start(e.target); }
+        });
+      }, { rootMargin: '200px' });
+      videos.forEach(function (v) { observer.observe(v); });
+    })();
+  </script>
 </section>
 
 <!-- Art (Featured) -->
@@ -214,9 +232,7 @@ title: Chahat Kalsi
   <div class="gallery">
     {% for painting in site.data.art_featured %}
     <figure>
-      <a href="{{ painting.file | prepend: '/assets/' | relative_url }}" target="_blank">
-        <img src="{{ painting.file | prepend: '/assets/' | relative_url }}" alt="{{ painting.alt }}">
-      </a>
+      {% include img.html src=painting.file alt=painting.alt size="thumb" %}
       <figcaption>{{ painting.caption }}</figcaption>
     </figure>
     {% endfor %}
@@ -237,9 +253,8 @@ title: Chahat Kalsi
     {% for post in display_posts %}
     <a class="blog-card" href="{{ post.url | relative_url }}">
       {% if post.teaser %}
-      <img class="blog-card-thumb"
-           src="{{ post.teaser | prepend: '/assets/' | relative_url }}"
-           alt="{{ post.teaser_alt | default: post.title }}">
+      {% assign teaser_alt = post.teaser_alt | default: post.title %}
+      {% include img.html src=post.teaser alt=teaser_alt class="blog-card-thumb" size="thumb" link=false %}
       {% endif %}
       <div class="blog-card-body">
         <h3>{{ post.title }}</h3>

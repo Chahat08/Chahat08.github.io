@@ -13,9 +13,7 @@ description: More watercolor journal pages by Chahat Kalsi.
 <div class="gallery">
   {% for painting in site.data.art_all %}
   <figure>
-    <a href="{{ painting.file | prepend: '/assets/' | relative_url }}" target="_blank">
-      <img src="{{ painting.file | prepend: '/assets/' | relative_url }}" alt="{{ painting.alt }}">
-    </a>
+    {% include img.html src=painting.file alt=painting.alt size="thumb" %}
     <figcaption>{{ painting.caption }}</figcaption>
   </figure>
   {% endfor %}

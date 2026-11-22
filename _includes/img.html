@@ -1,0 +1,12 @@
+{%- comment -%}
+  Shows the web-sized copy of an image, lazy-loaded, linked to the full-size original in a new tab.
+  src: path under assets/, e.g. "blog/halloween_26/1.jpg"
+  alt, class, style: as on <img>
+  size: "thumb" (600px) or "large" (1600px, default)
+  link=false: no link (for images already inside a link, like blog cards)
+  eager=true: load immediately (for images at the top of a page)
+{%- endcomment -%}
+{%- capture img_src -%}{% include img_url.html src=include.src size=include.size %}{%- endcapture -%}
+{%- unless include.link == false -%}<a href="{{ include.src | prepend: '/assets/' | relative_url }}" target="_blank" rel="noopener">{%- endunless -%}
+<img src="{{ img_src }}" alt="{{ include.alt | escape_once }}"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.style %} style="{{ include.style }}"{% endif %} loading="{% if include.eager %}eager{% else %}lazy{% endif %}" decoding="async">
+{%- unless include.link == false -%}</a>{%- endunless -%}
