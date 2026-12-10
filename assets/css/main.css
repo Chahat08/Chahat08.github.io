@@ -594,7 +594,9 @@ ol.pubs li, ol.posters li {
   margin: 1.25rem 0;
 }
 
-.post-figure a {
+/* Photo links only; links in captions stay inline with the text. */
+.post-figure > a,
+.post-figure > div > a {
   display: block;
 }
 
@@ -625,6 +627,79 @@ ol.pubs li, ol.posters li {
 .photo-row > a {
   flex: 1;
   min-width: 0;
+}
+
+/* Rows of one wide and one portrait photo (either side), or one full-width photo.
+   Portraits keep their full 3:4 shape and set their row's height; wide photos fill the
+   rest, trimmed top and bottom. A full-width photo is cropped to the same row height. */
+.collage {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: .5rem;
+}
+
+.collage > a {
+  grid-column: span 2;
+}
+
+.collage > .collage-wide {
+  grid-column: span 5;
+  position: relative;
+}
+
+.collage > .collage-full {
+  grid-column: 1 / -1;
+  position: relative;
+  aspect-ratio: 21 / 8;
+}
+
+.post-figure .collage img {
+  height: auto;
+  aspect-ratio: 3 / 4;
+}
+
+.post-figure .collage-wide img,
+.post-figure .collage-full img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+/* Photos in one row at exactly equal height, nothing cropped: include each with
+   ratio=<width / height>. Each photo's share of the row grows with its ratio, and the
+   ratio also reserves its space before it loads, so the row never jumps. */
+.photo-strip {
+  display: flex;
+  gap: .5rem;
+  align-items: flex-start;
+}
+
+.photo-strip > a {
+  flex: 0 1 0;
+  min-width: 0;
+}
+
+.post-figure .photo-strip img {
+  height: auto;
+}
+
+/* Videos side by side at equal height: give each `style="flex: <width / height>"`.
+   Their width/height attributes reserve the right space before they load. */
+.video-row {
+  display: flex;
+  gap: .5rem;
+  align-items: flex-start;
+}
+
+.video-row video {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ink);
+  box-sizing: border-box;
+  background: var(--rule);
 }
 
 .post-content pre {
@@ -789,8 +864,7 @@ footer {
 
 @media (max-width: 600px) {
   .photo-row { flex-wrap: wrap; }
-  .photo-row > a { flex-basis: calc(50% - .25rem); }
-}
+  .photo-row > a { flex-basis: calc(50% - .25rem); }}
 
 @media (max-width: 460px) {
   .gallery { grid-template-columns: 1fr; }

@@ -202,24 +202,6 @@ title: Chahat Kalsi
     </figure>
     {% endfor %}
   </div>
-  <script>
-    // Demo videos only download once they scroll into view; until then the poster image shows.
-    (function () {
-      var videos = document.querySelectorAll('video[data-lazy-video]');
-      function start(video) {
-        video.querySelectorAll('source[data-src]').forEach(function (s) { s.src = s.dataset.src; });
-        video.load();
-        video.play().catch(function () {});
-      }
-      if (!('IntersectionObserver' in window)) { videos.forEach(start); return; }
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { observer.unobserve(e.target); start(e.target); }
-        });
-      }, { rootMargin: '200px' });
-      videos.forEach(function (v) { observer.observe(v); });
-    })();
-  </script>
 </section>
 
 <!-- Art (Featured) -->
