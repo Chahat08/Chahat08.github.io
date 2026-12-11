@@ -74,7 +74,7 @@ Why then was I surprised to find that this contrast of odds also holds in my pic
     {% include img.html src="blog/prospect_park/winter3.jpg" alt="A waterfall tumbling over snowy boulders beneath a rustic bridge" size="thumb" ratio="0.75" %}
     {% include img.html src="blog/prospect_park/winter4.jpg" alt="A rustic wooden footbridge over a dark stream in snowy woods" size="thumb" ratio="0.75" %}
   </div>
-  <figcaption>Insert a smart metaphor for life here with how cold and cozy these pictures are.</figcaption>
+  <figcaption>Insert a smart metaphor for life here with how warm and cold these pictures look.</figcaption>
 </figure>
 
 One of my favorite memories from last year's winters was decorating random snowmen made and left by other park visitors. I have always been amused with the idea that someone comes to check on the snowman they made a few days back, only to find that it now has curly hair made out of pinecones! Making one larger than a few feet tall remains an unaccomplished challenge for me, yet not for lack of trying. I remember my fingers almost falling off from how cold it was when I made the small guy in the picture. Well, it's something to look forward to when it snows this year then.
@@ -85,7 +85,7 @@ One of my favorite memories from last year's winters was decorating random snowm
     {% include img.html src="blog/prospect_park/snowman2.jpg" alt="A snowman with a crown of pinecones and oak-leaf ears in the snowy woods" size="thumb" ratio="0.75" %}
     {% include img.html src="blog/prospect_park/snowman3.jpg" alt="A swan sculpted from snow on a stone ledge" size="thumb" ratio="1.3333" %}
   </div>
-  <figcaption>Left - The first snowman hand-crafted by my severely frostbitten fingers. Middle - Decorated someone else's snowman. Right - Someone made a dove and I had to take its picture! </figcaption>
+  <figcaption>Left - The first snowman hand-crafted by my severely frostbitten fingers. Middle - Decorated someone else's snowman. Right - I obviously had to take a picture of this snowdove made by some talented park goer! </figcaption>
 </figure>
 
 **Spring**
