@@ -55,7 +55,7 @@ Mid summer rains deserve a special mention here. In fact, my absolute favorite t
 
 **Fall**
 
-Slowly but surely the seasons change from summer into fall, marked by trees. 
+Slowly but surely the seasons change from summer into fall, marked by the trees changing their colors. 
 
 Somehow of all the seasons, I have the least amount of pictures of the park in fall. I cannot quite reason as to why that is, though I reckon that the fact that the VIS conference happens around this time, drawing me out of the city, combined with post-summer blues and the very fact that the season itself is fleeting, all contribute to it.
 
@@ -90,7 +90,7 @@ One of my favorite memories from last year's winters was decorating random snowm
 
 **Spring**
 
-When I moved to New York for my masters a few years back I realised that the long-drawn cold season with a lack of greenery tends to weigh down on me as the months go by. Spring then comes to the rescue! It starts with a spring shower or a few to wake the trees up....
+My first winter after moving into New York was when I realised that the long-drawn cold season with a lack of greenery tends to weigh down heavy on me as the months go by. Spring then comes to the rescue! It starts with a spring shower or a few to wake the trees up....
 
 <figure class="post-figure">
   <div class="collage">
@@ -103,6 +103,8 @@ When I moved to New York for my masters a few years back I realised that the lon
 
 ...and before you know it, the trees are pink and gold, flowers are blossoming, grass is greener, and birds are chirping all around! Hard not to get swept up in the joy of the season!
 
+<a href="https://www.youtube.com/watch?v=nBz6O4UewtI&list=RDnBz6O4UewtI&start_radio=1" target="_blank" rel="noopener">It all became so lovely. Those bluest skies above me.</a>  
+
 <figure class="post-figure">
   <div class="collage">
     
@@ -112,7 +114,13 @@ When I moved to New York for my masters a few years back I realised that the lon
   <figcaption>I have also <a href="{{ '/assets/art/prospect_park_spring2.jpg' | relative_url }}" target="_blank" rel="noopener">painted the scene on the right</a>. I am realizing that I do love painting in spring quite a lot.</figcaption>
 </figure>
 
-
-<a href="https://www.youtube.com/watch?v=nBz6O4UewtI&list=RDnBz6O4UewtI&start_radio=1" target="_blank" rel="noopener">It all became so lovely. Those bluest skies above me.</a>   
-
-I look forward to next year!
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+  
+I look forward to many prospective (yes, pun fully intended) visitations next year!
