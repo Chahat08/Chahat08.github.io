@@ -77,7 +77,7 @@ Why then was I surprised to find that this contrast of odds also holds in my pic
   <figcaption>Insert a smart metaphor for life here with how warm and cold these pictures look.</figcaption>
 </figure>
 
-One of my favorite memories from last year's winters was decorating random snowmen made and left by other park visitors. I have always been amused with the idea that someone comes to check on the snowman they made a few days back, only to find that it now has curly hair made out of pinecones! Making one larger than a few feet tall remains an unaccomplished challenge for me, yet not for lack of trying. I remember my fingers almost falling off from how cold it was when I made the small guy in the picture. Well, it's something to look forward to when it snows this year then.
+One of my favorite memories from last year's winters was decorating random snowmen made and left by other park visitors. I have always been amused with the idea that someone comes to check on the snowman they made a few days back, only to find that it now has curly hair made out of pinecones! Making one larger than a few feet tall remains an unaccomplished challenge for me, yet not for lack of trying. I remember my fingers almost falling off from how cold it was when I made the small guy in the leftmost picture below. Well, it's something to look forward to when it snows this year then.
 
 <figure class="post-figure">
   <div class="photo-strip">
@@ -89,8 +89,9 @@ One of my favorite memories from last year's winters was decorating random snowm
 </figure>
 
 **Spring**
+Spring has forever been close to my heart. Back in India, I associated it with Lohri, Baisakhi, Chandigarh's rose and chrysanthemum festivals, and my birthday, so I had a lot to look forward to. All the aforementioned festivals, however, land smack in the middle of winters here in New York. The long-drawn cold season with a lack of greenery tends to weigh down heavy on me as the months go by. 
 
-My first winter after moving into New York was when I realised that the long-drawn cold season with a lack of greenery tends to weigh down heavy on me as the months go by. Spring then comes to the rescue! It starts with a spring shower or a few to wake the trees up....
+But, time goes, and slowly but surely spring always does come to the rescue! It starts with a spring shower or a few to wake the trees up....
 
 <figure class="post-figure">
   <div class="collage">

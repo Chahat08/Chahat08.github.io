@@ -2,7 +2,8 @@
 
 For assets/<path>/<name>.<ext> it writes:
   assets/web/<path>/<name>-600.webp   (previews: galleries, thumbnails, cards)
-  assets/web/<path>/<name>-1600.webp  (images shown in a page)
+  assets/web/<path>/<name>-1000.webp  (images shown in a page, for most screens)
+  assets/web/<path>/<name>-1600.webp  (images shown in a page, for sharp screens)
 plus assets/web/icon-192.png for the favicon.
 
 Originals are never modified; pages link to them so a click opens the full-size
@@ -22,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 OUT = ASSETS / "web"
 MANIFEST = OUT / "manifest.json"
-WIDTHS = (600, 1600)
+WIDTHS = (600, 1000, 1600)
 EXTS = {".jpg", ".jpeg", ".png"}
 QUALITY = 80
 VERSION = 1  # bump to rebuild every copy after changing the settings above

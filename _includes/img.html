@@ -2,13 +2,26 @@
   Shows the web-sized copy of an image, lazy-loaded, linked to the full-size original in a new tab.
   src: path under assets/, e.g. "blog/halloween_26/1.jpg"
   alt, class, style: as on <img>
-  size: "thumb" (600px) or "large" (1600px, default)
+  size: "thumb" (600px) or "large" (default). A large image lists its 600, 1000 and 1600px
+        copies so each browser downloads the smallest one that is sharp at the size shown.
   link=false: no link (for images already inside a link, like blog cards)
   link_class: class for the link, e.g. to place it in a grid
+  sizes: how wide a large image is shown, for picking its copy (default: the text column;
+         collage-wide images default to their 5/7 share of it)
   ratio: the image's width / height, for a .photo-strip row (e.g. 0.75 portrait, 1.333 landscape)
   eager=true: load immediately (for images at the top of a page)
 {%- endcomment -%}
 {%- capture img_src -%}{% include img_url.html src=include.src size=include.size %}{%- endcapture -%}
+{%- assign img_srcset = "" -%}
+{%- if include.size != "thumb" and img_src contains "/assets/web/" -%}
+  {%- assign img_stem = include.src | split: "." | pop | join: "." | prepend: "/assets/web/" -%}
+  {%- assign img_widths = "600,1000,1600" | split: "," -%}
+  {%- for w in img_widths -%}
+    {%- assign img_copy = img_stem | append: "-" | append: w | append: ".webp" -%}
+    {%- assign img_hit = site.static_files | where: "path", img_copy | first -%}
+    {%- if img_hit -%}{%- capture img_srcset -%}{{ img_srcset }}{% if img_srcset != "" %}, {% endif %}{{ img_copy | relative_url }} {{ w }}w{%- endcapture -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
 {%- unless include.link == false -%}<a href="{{ include.src | prepend: '/assets/' | relative_url }}"{% if include.link_class %} class="{{ include.link_class }}"{% endif %}{% if include.ratio %} style="flex-grow: {{ include.ratio }}"{% endif %} target="_blank" rel="noopener">{%- endunless -%}
-<img src="{{ img_src }}" alt="{{ include.alt | escape_once }}"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.style or include.ratio %} style="{% if include.ratio %}aspect-ratio: {{ include.ratio }};{% endif %}{{ include.style }}"{% endif %} loading="{% if include.eager %}eager{% else %}lazy{% endif %}" decoding="async">
+<img src="{{ img_src }}"{% if img_srcset != "" %} srcset="{{ img_srcset }}" sizes="{% unless include.eager %}auto, {% endunless %}{% if include.sizes %}{{ include.sizes }}{% elsif include.link_class == "collage-wide" %}(max-width: 48rem) 72vw, 34rem{% else %}(max-width: 48rem) 100vw, 48rem{% endif %}"{% endif %} alt="{{ include.alt | escape_once }}"{% if include.class %} class="{{ include.class }}"{% endif %}{% if include.style or include.ratio %} style="{% if include.ratio %}aspect-ratio: {{ include.ratio }};{% endif %}{{ include.style }}"{% endif %} loading="{% if include.eager %}eager{% else %}lazy{% endif %}" decoding="async">
 {%- unless include.link == false -%}</a>{%- endunless -%}
