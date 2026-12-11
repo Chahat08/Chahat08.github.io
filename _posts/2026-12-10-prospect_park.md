@@ -88,8 +88,9 @@ One of my favorite memories from last year's winters was decorating random snowm
   <figcaption>Left - The first snowman hand-crafted by my severely frostbitten fingers. Middle - Decorated someone else's snowman. Right - I obviously had to take a picture of this snowdove made by some talented park goer! </figcaption>
 </figure>
 
-**Spring**
-Spring has forever been close to my heart. Back in India, I associated it with Lohri, Baisakhi, Chandigarh's rose and chrysanthemum festivals, and my birthday, so I had a lot to look forward to. All the aforementioned festivals, however, land smack in the middle of winters here in New York. The long-drawn cold season with a lack of greenery tends to weigh down heavy on me as the months go by. 
+**Spring**  
+
+Spring has forever been close to my heart. Back in India, I associated it with Lohri, Baisakhi, Chandigarh's rose and chrysanthemum festivals, and my birthday, so I had a lot to look forward to. All the aforementioned festivals, however, land smack in the middle of winters here in New York. The long-drawn cold season, with a marked lack of greenery, tends to weigh down heavy on me as the months go by. 
 
 But, time goes, and slowly but surely spring always does come to the rescue! It starts with a spring shower or a few to wake the trees up....
 
@@ -102,9 +103,7 @@ But, time goes, and slowly but surely spring always does come to the rescue! It 
   <figcaption>I remember getting sick from how unexpectedly cold it was when I <a href="{{ '/assets/art/prospect_park_spring.jpg' | relative_url }}" target="_blank" rel="noopener">painted the scene on the right</a>. The painting turned out nicely though (this post's header image)! It was the first time I used masking fluid. </figcaption>
 </figure>
 
-...and before you know it, the trees are pink and gold, flowers are blossoming, grass is greener, and birds are chirping all around! Hard not to get swept up in the joy of the season!
-
-<a href="https://www.youtube.com/watch?v=nBz6O4UewtI&list=RDnBz6O4UewtI&start_radio=1" target="_blank" rel="noopener">It all became so lovely. Those bluest skies above me.</a>  
+...and before you know it, the trees are pink and gold, flowers are blossoming, grass is greener, and birds are chirping all around! Hard not to get swept up in the joy of the season! 
 
 <figure class="post-figure">
   <div class="collage">
@@ -114,6 +113,8 @@ But, time goes, and slowly but surely spring always does come to the rescue! It 
   </div>
   <figcaption>I have also <a href="{{ '/assets/art/prospect_park_spring2.jpg' | relative_url }}" target="_blank" rel="noopener">painted the scene on the right</a>. I am realizing that I do love painting in spring quite a lot.</figcaption>
 </figure>
+
+<a href="https://www.youtube.com/watch?v=nBz6O4UewtI&list=RDnBz6O4UewtI&start_radio=1" target="_blank" rel="noopener">It all became so lovely. Those bluest skies above me.</a>    
 
 .  
 .  
