@@ -59,7 +59,7 @@ Slowly but surely the seasons change from summer into fall, marked by the trees 
 
 Somehow of all the seasons, I have the least amount of pictures of the park in fall. I cannot quite reason as to why that is, though I reckon that the fact that the VIS conference happens around this time, drawing me out of the city, combined with post-summer blues and the very fact that the season itself is fleeting, all contribute to it.
 
-I owe to myself to visit the park more during Fall'27.
+I owe it to myself to visit the park more during Fall'27.
 
 **Winter**
 
@@ -90,9 +90,9 @@ One of my favorite memories from last year's winters was decorating random snowm
 
 **Spring**  
 
-Spring has forever been close to my heart. Back in India, I associated it with Lohri, Baisakhi, Chandigarh's rose and chrysanthemum festivals, and my birthday, so I had a lot to look forward to. All the aforementioned festivals, however, land smack in the middle of winters here in New York. The long-drawn cold season, with a marked lack of greenery, tends to weigh down heavy on me as the months go by. 
+Spring has forever been close to my heart. Back in India, I associated it with Lohri, Baisakhi, Chandigarh's rose and chrysanthemum festivals, and my birthday. So, I had a lot to look forward to every spring. All the aforementioned festivals, however, land smack in the middle of winters here in New York. The long-drawn cold season, with a marked lack of greenery, tends to weigh down heavy on me as the months go by. 
 
-But, time goes, and slowly but surely spring always does come to the rescue! It starts with a spring shower or a few to wake the trees up....
+But, time goes, and slowly but surely spring always does come to the rescue! It starts with a shower or a few to wake the trees up....
 
 <figure class="post-figure">
   <div class="collage">
