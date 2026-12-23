@@ -4,7 +4,7 @@ redirect_from:
 title: Rubies&Emeralds (Shadertoy)
 teaser: blog/rubies_emeralds/rubies_emeralds.png
 teaser_alt: Rubies&Emeralds shader
-featured: true
+featured: false
 graphic: true
 graphic_video: blog/rubies_emeralds/rubies_emeralds.webm
 graphic_poster: blog/rubies_emeralds/rubies_emeralds.png

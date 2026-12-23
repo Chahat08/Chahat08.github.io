@@ -5,7 +5,10 @@
   venue: "Transactions on Visualization and Computer Graphics (TVCG), PacificVis, 2027"
   thumb: papers/bioset_tvcg/bioset.png
   links:
-
+    - label: Preprint (arXiv)
+        url: https://arxiv.org/abs/2612.35829
+    - label: Code
+        url: https://github.com/nyu-vis-krueger-group/BioSET
 
 
 - title: "CellGalaxy: Multiscale Exploration of Biomedical Image Embeddings"
@@ -15,7 +18,8 @@
   venue: "IEEE Pacific Visualization (PacificVis), 2027 (Conditionally Accepted)"
   thumb: papers/cellgalaxy/cellgalaxy2.png
   links:
-
+    - label: Code
+        url: https://github.com/nyu-vis-krueger-group/CellGalaxy
 
 
 - title: "BioSET: Biomarker-based Spatial co-Expression analysis in Tumor environments"

@@ -4,7 +4,7 @@ redirect_from:
 title: Aces of Hearts (Shadertoy)
 teaser: blog/ace_of_hearts/ace_of_hearts.png
 teaser_alt: Aces of Hearts shader
-featured: false
+featured: true
 graphic: true
 graphic_video: blog/ace_of_hearts/ace_of_hearts.webm
 graphic_poster: blog/ace_of_hearts/ace_of_hearts.png
